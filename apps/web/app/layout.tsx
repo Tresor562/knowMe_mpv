@@ -20,6 +20,9 @@ export const metadata = {
   title: 'KnowMe',
   description: 'Mieux se connaître, vraiment.',
   applicationName: 'KnowMe',
+  metadataBase: new URL('https://knowme-android.vercel.app'),
+  openGraph: { type: 'website', siteName: 'KnowMe', title: 'KnowMe', description: 'Mieux se connaître, vraiment.' },
+  twitter: { card: 'summary_large_image' as const, title: 'KnowMe', description: 'Mieux se connaître, vraiment.', images: ['/opengraph-image'] },
   icons: { icon: '/brand/knowme-logo.svg', apple: '/brand/knowme-logo.svg' },
   appleWebApp: {
     capable: true,
