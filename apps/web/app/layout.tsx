@@ -17,12 +17,15 @@ import { ThemeRuntime } from '../components/theme-runtime';
 import { RuntimeExperienceProvider } from '../components/runtime-experience-provider';
 
 export const metadata = {
-  title: 'KnowMe',
-  description: 'Mieux se connaître, vraiment.',
+  title: 'KnowMe — Application sociale et de messagerie | HONTAVYR',
+  description: 'KnowMe est une application sociale et de messagerie créée par HONTYX (Trésor HONTONNOU). Découvrez les profils, échanges, groupes et contenus de la communauté KnowMe.',
   applicationName: 'KnowMe',
+  creator: 'HONTYX — Trésor HONTONNOU',
+  publisher: 'HONTAVYR',
+  authors: [{ name: 'HONTYX', url: 'https://tresor-hontonnou-portfolio-six.vercel.app/' }],
   metadataBase: new URL('https://knowme-android.vercel.app'),
-  openGraph: { type: 'website', siteName: 'KnowMe', title: 'KnowMe', description: 'Mieux se connaître, vraiment.' },
-  twitter: { card: 'summary_large_image' as const, title: 'KnowMe', description: 'Mieux se connaître, vraiment.', images: ['/opengraph-image'] },
+  openGraph: { type: 'website', siteName: 'KnowMe', title: 'KnowMe — Application sociale et de messagerie | HONTAVYR', description: 'KnowMe est une application sociale et de messagerie créée par HONTYX (Trésor HONTONNOU). Découvrez les profils, échanges, groupes et contenus de la communauté KnowMe.' },
+  twitter: { card: 'summary_large_image' as const, title: 'KnowMe — Application sociale et de messagerie | HONTAVYR', description: 'KnowMe est une application sociale et de messagerie créée par HONTYX (Trésor HONTONNOU). Découvrez les profils, échanges, groupes et contenus de la communauté KnowMe.', images: ['/opengraph-image'] },
   icons: { icon: '/brand/knowme-logo.svg', apple: '/brand/knowme-logo.svg' },
   appleWebApp: {
     capable: true,
